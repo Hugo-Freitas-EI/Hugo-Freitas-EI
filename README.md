@@ -1,6 +1,6 @@
 ## Hi, I'm Hugo
 
-I'm a Computer Engineering graduate from ESTGV (Instituto Politécnico de Viseu), based in São João da Madeira, Portugal, with a focus on databases and web solutions. I'm looking for my first role as a full-stack developer.
+I'm a Computer Engineering graduate from ESTGV (Instituto Politécnico de Viseu), based in São João da Madeira, Portugal, with a focus on databases, data analysis and web solutions. I'm looking for my first role as a junior data analyst or full-stack developer.
 
 ### What I work with
 
